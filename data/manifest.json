@@ -1,0 +1,60 @@
+{
+  "episodes": [
+    "episode",
+    "person",
+    "period",
+    "site",
+    "discharged_on",
+    "severity",
+    "language",
+    "functional_item",
+    "baseline"
+  ],
+  "exams": [
+    "exam",
+    "episode",
+    "site",
+    "taken_on",
+    "tool",
+    "score",
+    "received_on"
+  ],
+  "events": [
+    "event",
+    "episode",
+    "kind",
+    "happened_on",
+    "received_on"
+  ],
+  "calibration": [
+    "edge",
+    "from_scale",
+    "to_scale",
+    "language",
+    "severity",
+    "item",
+    "minimum",
+    "maximum",
+    "independent_from",
+    "effective",
+    "approved",
+    "suspended"
+  ],
+  "review_policy": [
+    "row",
+    "functional_item",
+    "severity",
+    "weight",
+    "least_classified",
+    "coverage_min",
+    "gap_line"
+  ],
+  "case_actions": [
+    "action",
+    "meeting",
+    "episode",
+    "site",
+    "state",
+    "sources"
+  ]
+}
