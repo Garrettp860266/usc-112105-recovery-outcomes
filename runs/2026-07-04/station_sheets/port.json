@@ -1,0 +1,1286 @@
+{
+  "case_count": 40,
+  "cases": [
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-meal-dual-a",
+            "yue-moderate-meal-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-port-00",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-port-00",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-00-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-port-00-26",
+        "c-port-00-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-port-01",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-port-01",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-01-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-port-01-26",
+        "c-port-01-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-port-02",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "r-port-02",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-02-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-port-02-26",
+        "c-port-02-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-port-03",
+      "event_ids": [
+        "c-port-03-death"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "death",
+      "period": "current",
+      "person": "c-port-03",
+      "reason": "death_on_or_before_boundary",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-port-03-26",
+        "c-port-03-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-dual-a",
+            "cmn-severe-meal-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-port-04",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-port-04",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-04-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-port-04-26",
+        "c-port-04-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-port-05",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-port-05",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-05-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-port-05-26",
+        "c-port-05-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-port-06",
+      "event_ids": [
+        "c-port-06-refused"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "meal",
+      "outcome": "refused",
+      "period": "current",
+      "person": "c-port-06",
+      "reason": "explicit_refusal",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-port-07",
+      "event_ids": [
+        "c-port-07-transfer"
+      ],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "r-port-07",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-07-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-port-07-26",
+        "c-port-07-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-dual-a",
+            "cmn-moderate-meal-dual-b"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-port-08",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-port-08",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-08-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-port-08-26",
+        "c-port-08-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-port-09",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-port-09",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-09-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-port-09-26",
+        "c-port-09-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-severe-meal-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-port-10",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-port-10",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-10-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-port-10-26",
+        "c-port-10-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-port-11",
+      "event_ids": [
+        "c-port-11-missing"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "pending",
+      "period": "current",
+      "person": "c-port-11",
+      "reason": "lost_contact_material_pending",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-dual-a",
+            "cmn-moderate-meal-dual-b"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-port-12",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-port-12",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-12-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-port-12-26",
+        "c-port-12-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-port-13",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-port-13",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-13-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-port-13-26",
+        "c-port-13-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-port-14",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-port-14",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-14-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-port-14-26",
+        "c-port-14-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-port-15",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-port-15",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-15-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-port-15-26",
+        "c-port-15-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-dual-a",
+            "cmn-severe-meal-dual-b"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-port-16",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-port-16",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-16-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-port-16-26",
+        "c-port-16-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-port-17",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-port-17",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-17-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-port-17-26",
+        "c-port-17-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-port-18",
+      "event_ids": [],
+      "exam_submitting_site": null,
+      "functional_item": "meal",
+      "outcome": "pending",
+      "period": "current",
+      "person": "c-port-18",
+      "reason": "no_visible_exam_in_window",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-port-19",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-port-19",
+      "reason": "concordant_paths",
+      "selected_exam": "c-port-19-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-port-19-26",
+        "c-port-19-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-meal-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-port-00",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-port-00",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-00-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-00-26",
+        "r-port-00-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-port-01",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-port-01",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-01-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-port-01-26",
+        "r-port-01-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-port-02",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-port-02",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-02-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-02-26",
+        "r-port-02-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-port-03",
+      "event_ids": [
+        "r-port-03-death"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "death",
+      "period": "reference",
+      "person": "r-port-03",
+      "reason": "death_on_or_before_boundary",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-03-26",
+        "r-port-03-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-port-04",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-port-04",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-04-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-port-04-26",
+        "r-port-04-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-port-05",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-port-05",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-05-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-05-26",
+        "r-port-05-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-port-06",
+      "event_ids": [
+        "r-port-06-refused"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "meal",
+      "outcome": "refused",
+      "period": "reference",
+      "person": "r-port-06",
+      "reason": "explicit_refusal",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-port-07",
+      "event_ids": [
+        "r-port-07-transfer"
+      ],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-port-07",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-07-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-port-07-26",
+        "r-port-07-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-port-08",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-port-08",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-08-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-08-26",
+        "r-port-08-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-port-09",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-port-09",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-09-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-09-26",
+        "r-port-09-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-severe-meal-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-port-10",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-port-10",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-10-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-port-10-26",
+        "r-port-10-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-port-11",
+      "event_ids": [
+        "r-port-11-missing"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "pending",
+      "period": "reference",
+      "person": "r-port-11",
+      "reason": "lost_contact_material_pending",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-port-12",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-port-12",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-12-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-12-26",
+        "r-port-12-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-port-13",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-port-13",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-13-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-port-13-26",
+        "r-port-13-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-port-14",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-port-14",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-14-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-14-26",
+        "r-port-14-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-port-15",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-port-15",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-15-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-15-26",
+        "r-port-15-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-port-16",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-port-16",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-16-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-port-16-26",
+        "r-port-16-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-port-17",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-port-17",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-17-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-17-26",
+        "r-port-17-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-port-18",
+      "event_ids": [
+        "r-port-18-late_packet"
+      ],
+      "exam_submitting_site": "port",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-port-18",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-18-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-port-18-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-port-19",
+      "event_ids": [],
+      "exam_submitting_site": "port",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-port-19",
+      "reason": "concordant_paths",
+      "selected_exam": "r-port-19-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-port-19-26",
+        "r-port-19-29"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "all_strata_raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "common_population_coverage": 1.0,
+      "current_period": "current",
+      "deaths": {
+        "current": 0,
+        "reference": 0
+      },
+      "functional_item": "meal",
+      "gap_interval": {
+        "lower": -0.078571,
+        "upper": 0.0
+      },
+      "gap_line": -0.07,
+      "gate_failures": [],
+      "normalized_weights": {
+        "meal|moderate": 0.55,
+        "meal|severe": 0.45
+      },
+      "raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "recommendation": "verify_records",
+      "recommendation_reason": "interval_crosses_gap_line",
+      "reference_period": "reference",
+      "refused": {
+        "current": 1,
+        "reference": 1
+      },
+      "site": "port",
+      "strata": {
+        "meal|moderate": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 7,
+              "lower": 0.42857142857142855,
+              "point": 0.6,
+              "upper": 0.5714285714285714
+            },
+            "classified": 5,
+            "classified_episodes": [
+              "c-port-00",
+              "c-port-02",
+              "c-port-08",
+              "c-port-12",
+              "c-port-14"
+            ],
+            "deaths": 0,
+            "improved": 3,
+            "raw_denominator": 7,
+            "refused": 1,
+            "swing": 1,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 1
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 7,
+              "lower": 0.5714285714285714,
+              "point": 0.6666666666666666,
+              "upper": 0.5714285714285714
+            },
+            "classified": 6,
+            "classified_episodes": [
+              "r-port-00",
+              "r-port-02",
+              "r-port-08",
+              "r-port-12",
+              "r-port-14",
+              "r-port-18"
+            ],
+            "deaths": 0,
+            "improved": 4,
+            "raw_denominator": 7,
+            "refused": 1,
+            "swing": 0,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 0
+            }
+          },
+          "weight_published": 0.55
+        },
+        "meal|severe": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 3,
+              "lower": 0.3333333333333333,
+              "point": 0.3333333333333333,
+              "upper": 0.3333333333333333
+            },
+            "classified": 3,
+            "classified_episodes": [
+              "c-port-04",
+              "c-port-10",
+              "c-port-16"
+            ],
+            "deaths": 0,
+            "improved": 1,
+            "raw_denominator": 3,
+            "refused": 0,
+            "swing": 0,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 0
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 3,
+              "lower": 0.3333333333333333,
+              "point": 0.3333333333333333,
+              "upper": 0.3333333333333333
+            },
+            "classified": 3,
+            "classified_episodes": [
+              "r-port-04",
+              "r-port-10",
+              "r-port-16"
+            ],
+            "deaths": 0,
+            "improved": 1,
+            "raw_denominator": 3,
+            "refused": 0,
+            "swing": 0,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 0
+            }
+          },
+          "weight_published": 0.45
+        }
+      },
+      "supported_strata": [
+        "meal|moderate",
+        "meal|severe"
+      ],
+      "unsupported_strata": []
+    },
+    {
+      "all_strata_raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "common_population_coverage": 1.0,
+      "current_period": "current",
+      "deaths": {
+        "current": 1,
+        "reference": 1
+      },
+      "functional_item": "wash",
+      "gap_interval": {
+        "lower": -0.12,
+        "upper": 0.12
+      },
+      "gap_line": -0.08,
+      "gate_failures": [],
+      "normalized_weights": {
+        "wash|moderate": 0.6,
+        "wash|severe": 0.4
+      },
+      "raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "recommendation": "verify_records",
+      "recommendation_reason": "interval_crosses_gap_line",
+      "reference_period": "reference",
+      "refused": {
+        "current": 0,
+        "reference": 0
+      },
+      "site": "port",
+      "strata": {
+        "wash|moderate": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 5,
+              "lower": 0.2,
+              "point": 0.25,
+              "upper": 0.4
+            },
+            "classified": 4,
+            "classified_episodes": [
+              "c-port-05",
+              "c-port-09",
+              "c-port-15",
+              "c-port-17"
+            ],
+            "deaths": 1,
+            "improved": 1,
+            "raw_denominator": 6,
+            "refused": 0,
+            "swing": 1,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 1
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 5,
+              "lower": 0.2,
+              "point": 0.25,
+              "upper": 0.4
+            },
+            "classified": 4,
+            "classified_episodes": [
+              "r-port-05",
+              "r-port-09",
+              "r-port-15",
+              "r-port-17"
+            ],
+            "deaths": 1,
+            "improved": 1,
+            "raw_denominator": 6,
+            "refused": 0,
+            "swing": 1,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 1
+            }
+          },
+          "weight_published": 0.6
+        },
+        "wash|severe": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 4,
+              "lower": 0.75,
+              "point": 0.75,
+              "upper": 0.75
+            },
+            "classified": 4,
+            "classified_episodes": [
+              "c-port-01",
+              "c-port-07",
+              "c-port-13",
+              "c-port-19"
+            ],
+            "deaths": 0,
+            "improved": 3,
+            "raw_denominator": 4,
+            "refused": 0,
+            "swing": 0,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 0
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 4,
+              "lower": 0.75,
+              "point": 0.75,
+              "upper": 0.75
+            },
+            "classified": 4,
+            "classified_episodes": [
+              "r-port-01",
+              "r-port-07",
+              "r-port-13",
+              "r-port-19"
+            ],
+            "deaths": 0,
+            "improved": 3,
+            "raw_denominator": 4,
+            "refused": 0,
+            "swing": 0,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 0
+            }
+          },
+          "weight_published": 0.4
+        }
+      },
+      "supported_strata": [
+        "wash|moderate",
+        "wash|severe"
+      ],
+      "unsupported_strata": []
+    }
+  ],
+  "outcome_counts": {
+    "death": 2,
+    "improved": 17,
+    "not_improved": 16,
+    "pending": 3,
+    "refused": 2
+  },
+  "prior_actions_touching_site": [],
+  "queue_assisting": [],
+  "queue_owned": [
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "c-port-11",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "interval_crosses_gap_line",
+      "outcome": "pending",
+      "parallel_requests": [],
+      "period": "current",
+      "person": "c-port-11",
+      "responsible_site": "port",
+      "selected_exam": null,
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "c-port-18",
+      "functional_item": "meal",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "interval_crosses_gap_line",
+      "outcome": "pending",
+      "parallel_requests": [],
+      "period": "current",
+      "person": "c-port-18",
+      "responsible_site": "port",
+      "selected_exam": null,
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-port-11",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "interval_crosses_gap_line",
+      "outcome": "pending",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-port-11",
+      "responsible_site": "port",
+      "selected_exam": null,
+      "severity": "moderate",
+      "transferred": false
+    }
+  ],
+  "site": "port",
+  "transferred_cases_submitted_here": []
+}

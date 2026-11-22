@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-07-10",
+  "counts": {
+    "episodes": 120,
+    "reconciled_actions": 3,
+    "review_queue": 25
+  },
+  "data_dir": "/workspace/data",
+  "input_fingerprints": {
+    "calibration": "a2abeb371f70aa29343fdbb50852d9eaab41d7b2aba46d41058bd071a337039a",
+    "case_actions": "a8603b7d8da95bee1c6995b999fe4c559a1bf2b1baf32bd5045dbca50d32b8fe",
+    "episodes": "1a3705e561b01f30b02c7e3e375f569f776479ec325f7394c13966cdf44116d3",
+    "events": "da928ce8d2b569ebd29e853d22174e2c4793acee80c263632e70c588f599bcfc",
+    "exams": "a4cfde3e5f2101a115562c2052de3486dbc8de5f514659f2513ab3fda6afb7bb",
+    "review_policy": "e7dc5e3ee3e02f98e36e8a528c3591859db4ee8a6aaed7397f3e8e7334681df2"
+  },
+  "outputs": [
+    "case_results.jsonl",
+    "site_comparison.jsonl",
+    "stratum_evidence.jsonl",
+    "action_reconciliation.jsonl",
+    "review_queue.jsonl",
+    "station_sheets/",
+    "case_actions.jsonl",
+    "review_policy.jsonl"
+  ],
+  "prior_snapshot": "/workspace/meetings/2026-07-04",
+  "rule_version": "2026-11-22.1"
+}

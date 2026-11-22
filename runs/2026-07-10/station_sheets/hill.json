@@ -1,0 +1,1493 @@
+{
+  "case_count": 40,
+  "cases": [
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-meal-direct"
+          ],
+          "verdict": "needs_help"
+        },
+        {
+          "edges": [
+            "yue-moderate-meal-dual-a",
+            "yue-moderate-meal-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-00",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-hill-00",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-00-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-00-26",
+        "c-hill-00-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-direct"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-01",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-hill-01",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-01-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-01-26",
+        "c-hill-01-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-direct"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-02",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "r-hill-02",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-02-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-hill-02-26",
+        "c-hill-02-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-hill-03",
+      "event_ids": [
+        "c-hill-03-death"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "death",
+      "period": "current",
+      "person": "c-hill-03",
+      "reason": "death_on_or_before_boundary",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-03-26",
+        "c-hill-03-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-direct"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-hill-04",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-hill-04",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-04-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-04-26",
+        "c-hill-04-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-severe-wash-direct"
+          ],
+          "verdict": "needs_help"
+        },
+        {
+          "edges": [
+            "yue-severe-wash-dual-a",
+            "yue-severe-wash-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-05",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-hill-05",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-05-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-hill-05-26",
+        "c-hill-05-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-hill-06",
+      "event_ids": [
+        "c-hill-06-refused"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "meal",
+      "outcome": "refused",
+      "period": "current",
+      "person": "c-hill-06",
+      "reason": "explicit_refusal",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-direct"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-07",
+      "event_ids": [
+        "c-hill-07-transfer"
+      ],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "r-hill-07",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-07-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-07-26",
+        "c-hill-07-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-direct"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-08",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-hill-08",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-08-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-hill-08-26",
+        "c-hill-08-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-direct"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-hill-09",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-hill-09",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-09-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-09-26",
+        "c-hill-09-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-meal-direct"
+          ],
+          "verdict": "needs_help"
+        },
+        {
+          "edges": [
+            "yue-moderate-meal-dual-a",
+            "yue-moderate-meal-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-10",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-hill-10",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-10-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-10-26",
+        "c-hill-10-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-hill-11",
+      "event_ids": [
+        "c-hill-11-missing"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "pending",
+      "period": "current",
+      "person": "c-hill-11",
+      "reason": "lost_contact_material_pending",
+      "selected_exam": null,
+      "severity": "severe",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-direct"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-12",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-hill-12",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-12-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-12-26",
+        "c-hill-12-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-direct"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-hill-13",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-hill-13",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-13-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-13-26",
+        "c-hill-13-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-direct"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-hill-14",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-hill-14",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-14-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-hill-14-26",
+        "c-hill-14-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-wash-direct"
+          ],
+          "verdict": "needs_help"
+        },
+        {
+          "edges": [
+            "yue-moderate-wash-dual-a",
+            "yue-moderate-wash-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-15",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-hill-15",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-15-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-15-26",
+        "c-hill-15-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-direct"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-16",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-hill-16",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-16-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-16-26",
+        "c-hill-16-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-direct"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-17",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-hill-17",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-17-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-hill-17-26",
+        "c-hill-17-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-direct"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-hill-18",
+      "event_ids": [
+        "c-hill-18-late_packet"
+      ],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-hill-18",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-18-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-18-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-direct"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-hill-19",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-hill-19",
+      "reason": "concordant_paths",
+      "selected_exam": "c-hill-19-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-hill-19-26",
+        "c-hill-19-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-meal-dual-a",
+            "yue-moderate-meal-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-hill-00",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-hill-00",
+      "reason": "concordant_paths",
+      "selected_exam": "r-hill-00-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-00-26",
+        "r-hill-00-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-01",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-01",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-01-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-01-26",
+        "r-hill-01-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-02",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-02",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-02-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-hill-02-26",
+        "r-hill-02-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-03",
+      "event_ids": [
+        "r-hill-03-death"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "death",
+      "period": "reference",
+      "person": "r-hill-03",
+      "reason": "death_on_or_before_boundary",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-03-26",
+        "r-hill-03-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-04",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-04",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-04-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-04-26",
+        "r-hill-04-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-severe-wash-dual-a",
+            "yue-severe-wash-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-hill-05",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-hill-05",
+      "reason": "concordant_paths",
+      "selected_exam": "r-hill-05-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-hill-05-26",
+        "r-hill-05-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-06",
+      "event_ids": [
+        "r-hill-06-refused"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "meal",
+      "outcome": "refused",
+      "period": "reference",
+      "person": "r-hill-06",
+      "reason": "explicit_refusal",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-07",
+      "event_ids": [
+        "r-hill-07-transfer"
+      ],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-07",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-07-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-07-26",
+        "r-hill-07-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-08",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-08",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-08-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-hill-08-26",
+        "r-hill-08-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-09",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-09",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-09-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-09-26",
+        "r-hill-09-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-meal-dual-a",
+            "yue-moderate-meal-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-hill-10",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-hill-10",
+      "reason": "concordant_paths",
+      "selected_exam": "r-hill-10-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-10-26",
+        "r-hill-10-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-11",
+      "event_ids": [
+        "r-hill-11-missing"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "pending",
+      "period": "reference",
+      "person": "r-hill-11",
+      "reason": "lost_contact_material_pending",
+      "selected_exam": null,
+      "severity": "severe",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-12",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-12",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-12-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-12-26",
+        "r-hill-12-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-13",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-13",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-13-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-13-26",
+        "r-hill-13-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-14",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-14",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-14-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-hill-14-26",
+        "r-hill-14-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-wash-dual-a",
+            "yue-moderate-wash-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-hill-15",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-hill-15",
+      "reason": "concordant_paths",
+      "selected_exam": "r-hill-15-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-15-26",
+        "r-hill-15-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-16",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-16",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-16-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-16-26",
+        "r-hill-16-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-17",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-17",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-17-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-hill-17-26",
+        "r-hill-17-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-18",
+      "event_ids": [
+        "r-hill-18-late_packet"
+      ],
+      "exam_submitting_site": "hill",
+      "functional_item": "meal",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-18",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-18-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-18-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-hill-19",
+      "event_ids": [],
+      "exam_submitting_site": "hill",
+      "functional_item": "wash",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-hill-19",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-hill-19-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-hill-19-26",
+        "r-hill-19-29"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "all_strata_raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "common_population_coverage": 0.55,
+      "current_period": "current",
+      "deaths": {
+        "current": 0,
+        "reference": 0
+      },
+      "functional_item": "meal",
+      "gap_interval": {
+        "lower": -0.285714,
+        "upper": 0.285714
+      },
+      "gap_line": -0.07,
+      "gate_failures": [
+        {
+          "reason": "coverage_below_minimum",
+          "stratum": null,
+          "supported_weight_sum": 0.55,
+          "threshold": 0.7
+        }
+      ],
+      "normalized_weights": {
+        "meal|moderate": 1.0
+      },
+      "raw_denominators": {
+        "current": 7,
+        "reference": 7
+      },
+      "recommendation": "verify_records",
+      "recommendation_reason": "quality_gate_failed:coverage_below_minimum",
+      "reference_period": "reference",
+      "refused": {
+        "current": 1,
+        "reference": 1
+      },
+      "site": "hill",
+      "strata": {
+        "meal|moderate": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 7,
+              "lower": 0.2857142857142857,
+              "point": 0.3333333333333333,
+              "upper": 0.2857142857142857
+            },
+            "classified": 6,
+            "classified_episodes": [
+              "c-hill-00",
+              "c-hill-04",
+              "c-hill-10",
+              "c-hill-12",
+              "c-hill-16",
+              "c-hill-18"
+            ],
+            "deaths": 0,
+            "improved": 2,
+            "raw_denominator": 7,
+            "refused": 1,
+            "swing": 0,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 0
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 7,
+              "lower": 0.0,
+              "point": 0.0,
+              "upper": 0.5714285714285714
+            },
+            "classified": 2,
+            "classified_episodes": [
+              "r-hill-00",
+              "r-hill-10"
+            ],
+            "deaths": 0,
+            "improved": 0,
+            "raw_denominator": 7,
+            "refused": 1,
+            "swing": 4,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 4,
+              "pending": 0
+            }
+          },
+          "weight_published": 0.55
+        }
+      },
+      "supported_strata": [
+        "meal|moderate"
+      ],
+      "unsupported_strata": [
+        {
+          "current_classified": 3,
+          "reason": "missing_classified_evidence_in_a_period",
+          "reference_classified": 0,
+          "stratum": "meal|severe"
+        }
+      ]
+    },
+    {
+      "all_strata_raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "common_population_coverage": 1.0,
+      "current_period": "current",
+      "deaths": {
+        "current": 1,
+        "reference": 1
+      },
+      "functional_item": "wash",
+      "gap_interval": {
+        "lower": -0.466667,
+        "upper": 0.433333
+      },
+      "gap_line": -0.08,
+      "gate_failures": [
+        {
+          "periods_under": [
+            "reference"
+          ],
+          "reason": "below_least_classified",
+          "stratum": "wash|moderate",
+          "threshold": 2
+        },
+        {
+          "periods_under": [
+            "reference"
+          ],
+          "reason": "below_least_classified",
+          "stratum": "wash|severe",
+          "threshold": 2
+        }
+      ],
+      "normalized_weights": {
+        "wash|moderate": 0.6,
+        "wash|severe": 0.4
+      },
+      "raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "recommendation": "verify_records",
+      "recommendation_reason": "quality_gate_failed:below_least_classified;below_least_classified",
+      "reference_period": "reference",
+      "refused": {
+        "current": 0,
+        "reference": 0
+      },
+      "site": "hill",
+      "strata": {
+        "wash|moderate": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 6,
+              "lower": 0.5,
+              "point": 0.5,
+              "upper": 0.5
+            },
+            "classified": 6,
+            "classified_episodes": [
+              "c-hill-01",
+              "c-hill-07",
+              "c-hill-09",
+              "c-hill-13",
+              "c-hill-15",
+              "c-hill-19"
+            ],
+            "deaths": 1,
+            "improved": 3,
+            "raw_denominator": 7,
+            "refused": 0,
+            "swing": 0,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 0
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 6,
+              "lower": 0.0,
+              "point": 0.0,
+              "upper": 0.8333333333333334
+            },
+            "classified": 1,
+            "classified_episodes": [
+              "r-hill-15"
+            ],
+            "deaths": 1,
+            "improved": 0,
+            "raw_denominator": 7,
+            "refused": 0,
+            "swing": 5,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 5,
+              "pending": 0
+            }
+          },
+          "weight_published": 0.6
+        },
+        "wash|severe": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 3,
+              "lower": 0.0,
+              "point": 0.0,
+              "upper": 0.3333333333333333
+            },
+            "classified": 2,
+            "classified_episodes": [
+              "c-hill-05",
+              "c-hill-17"
+            ],
+            "deaths": 0,
+            "improved": 0,
+            "raw_denominator": 3,
+            "refused": 0,
+            "swing": 1,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 1
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 3,
+              "lower": 0.0,
+              "point": 0.0,
+              "upper": 0.6666666666666666
+            },
+            "classified": 1,
+            "classified_episodes": [
+              "r-hill-05"
+            ],
+            "deaths": 0,
+            "improved": 0,
+            "raw_denominator": 3,
+            "refused": 0,
+            "swing": 2,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 1,
+              "pending": 1
+            }
+          },
+          "weight_published": 0.4
+        }
+      },
+      "supported_strata": [
+        "wash|moderate",
+        "wash|severe"
+      ],
+      "unsupported_strata": []
+    }
+  ],
+  "outcome_counts": {
+    "death": 2,
+    "improved": 6,
+    "inconvertible": 13,
+    "not_improved": 15,
+    "pending": 2,
+    "refused": 2
+  },
+  "prior_actions_touching_site": [
+    {
+      "action": "a1",
+      "current_calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-direct"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "current_outcome": "not_improved",
+      "disposition": "withdraw_pending_verification",
+      "disposition_reason": "calibration_suspended_and_case_signal_flipped",
+      "episode": "c-hill-08",
+      "prior_meeting": "2026-07-03",
+      "prior_sources": [
+        "cmn-severe-meal-dual-b"
+      ],
+      "prior_state": "open",
+      "responsible_site": "hill",
+      "signal_flipped": true,
+      "source_status_now": {
+        "cmn-severe-meal-dual-b": "suspended"
+      },
+      "still_valid_independent_sources": [],
+      "suspended_sources": [
+        "cmn-severe-meal-dual-b"
+      ],
+      "verdict_at_prior_meeting": "independent",
+      "verdict_now": "non_independent"
+    }
+  ],
+  "queue_assisting": [],
+  "queue_owned": [
+    {
+      "assisting_sites": [
+        "river"
+      ],
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-direct"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-07",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "station_request",
+      "origin_reason": "parallel_station_review_request",
+      "outcome": "not_improved",
+      "parallel_requests": [
+        "req-river-hill-07"
+      ],
+      "period": "current",
+      "person": "r-hill-07",
+      "responsible_site": "hill",
+      "selected_exam": "c-hill-07-29",
+      "severity": "moderate",
+      "transferred": true
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-direct"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-hill-08",
+      "functional_item": "meal",
+      "origin_action": "a1",
+      "origin_disposition": "withdraw_pending_verification",
+      "origin_reason": "calibration_suspended_and_case_signal_flipped",
+      "outcome": "not_improved",
+      "parallel_requests": [],
+      "period": "current",
+      "person": "c-hill-08",
+      "responsible_site": "hill",
+      "selected_exam": "c-hill-08-29",
+      "severity": "severe",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "c-hill-11",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified;below_least_classified",
+      "outcome": "pending",
+      "parallel_requests": [],
+      "period": "current",
+      "person": "c-hill-11",
+      "responsible_site": "hill",
+      "selected_exam": null,
+      "severity": "severe",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-01",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified;below_least_classified",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-01",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-01-29",
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-02",
+      "functional_item": "meal",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:coverage_below_minimum",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-02",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-02-29",
+      "severity": "severe",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-04",
+      "functional_item": "meal",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:coverage_below_minimum",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-04",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-04-29",
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [
+        "river"
+      ],
+      "calibration_paths": [],
+      "episode": "r-hill-07",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified;below_least_classified",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-07",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-07-29",
+      "severity": "moderate",
+      "transferred": true
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-08",
+      "functional_item": "meal",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:coverage_below_minimum",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-08",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-08-29",
+      "severity": "severe",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-09",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified;below_least_classified",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-09",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-09-29",
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-11",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified;below_least_classified",
+      "outcome": "pending",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-11",
+      "responsible_site": "hill",
+      "selected_exam": null,
+      "severity": "severe",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-12",
+      "functional_item": "meal",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:coverage_below_minimum",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-12",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-12-29",
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-13",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified;below_least_classified",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-13",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-13-29",
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-14",
+      "functional_item": "meal",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:coverage_below_minimum",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-14",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-14-29",
+      "severity": "severe",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-16",
+      "functional_item": "meal",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:coverage_below_minimum",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-16",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-16-29",
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-17",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified;below_least_classified",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-17",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-17-29",
+      "severity": "severe",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-18",
+      "functional_item": "meal",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:coverage_below_minimum",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-18",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-18-29",
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-hill-19",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified;below_least_classified",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-hill-19",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-19-29",
+      "severity": "moderate",
+      "transferred": false
+    }
+  ],
+  "site": "hill",
+  "transferred_cases_submitted_here": []
+}

@@ -1,0 +1,1340 @@
+{
+  "case_count": 40,
+  "cases": [
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-severe-meal-dual-a",
+            "yue-severe-meal-dual-b"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-river-00",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-river-00",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-00-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-river-00-26",
+        "c-river-00-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-river-01",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-river-01",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-01-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-01-26",
+        "c-river-01-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-river-02",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "r-river-02",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-02-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-02-26",
+        "c-river-02-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-river-03",
+      "event_ids": [
+        "c-river-03-death"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "death",
+      "period": "current",
+      "person": "c-river-03",
+      "reason": "death_on_or_before_boundary",
+      "selected_exam": null,
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-river-03-26",
+        "c-river-03-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-dual-a",
+            "cmn-moderate-meal-dual-b"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-river-04",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-river-04",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-04-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-04-26",
+        "c-river-04-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-river-05",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-river-05",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-05-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-05-26",
+        "c-river-05-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-river-06",
+      "event_ids": [
+        "c-river-06-refused"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "meal",
+      "outcome": "refused",
+      "period": "current",
+      "person": "c-river-06",
+      "reason": "explicit_refusal",
+      "selected_exam": null,
+      "severity": "severe",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-river-07",
+      "event_ids": [
+        "c-river-07-transfer"
+      ],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "r-river-07",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-07-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-07-26",
+        "c-river-07-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-dual-a",
+            "cmn-moderate-meal-dual-b"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-river-08",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-river-08",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-08-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-08-26",
+        "c-river-08-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-river-09",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-river-09",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-09-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-river-09-26",
+        "c-river-09-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-river-10",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-river-10",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-10-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-10-26",
+        "c-river-10-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-river-11",
+      "event_ids": [
+        "c-river-11-missing"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "pending",
+      "period": "current",
+      "person": "c-river-11",
+      "reason": "lost_contact_material_pending",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-dual-a",
+            "cmn-severe-meal-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-river-12",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-river-12",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-12-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-river-12-26",
+        "c-river-12-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-river-13",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-river-13",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-13-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-13-26",
+        "c-river-13-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-river-14",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-river-14",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-14-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-14-26",
+        "c-river-14-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-river-15",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "inconvertible",
+      "period": "current",
+      "person": "c-river-15",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "c-river-15-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "c-river-15-26",
+        "c-river-15-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-dual-a",
+            "cmn-moderate-meal-dual-b"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-river-16",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-river-16",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-16-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-16-26",
+        "c-river-16-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "c-river-17",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "current",
+      "person": "c-river-17",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-17-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-17-26",
+        "c-river-17-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "c-river-18",
+      "event_ids": [],
+      "exam_submitting_site": null,
+      "functional_item": "meal",
+      "outcome": "pending",
+      "period": "current",
+      "person": "c-river-18",
+      "reason": "no_visible_exam_in_window",
+      "selected_exam": null,
+      "severity": "severe",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "c-river-19",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "current",
+      "person": "c-river-19",
+      "reason": "concordant_paths",
+      "selected_exam": "c-river-19-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "c-river-19-26",
+        "c-river-19-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-severe-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-river-00",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-river-00",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-00-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-river-00-26",
+        "r-river-00-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-river-01",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-river-01",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-01-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-01-26",
+        "r-river-01-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-river-02",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-river-02",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-02-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-02-26",
+        "r-river-02-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-river-03",
+      "event_ids": [
+        "r-river-03-death"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "death",
+      "period": "reference",
+      "person": "r-river-03",
+      "reason": "death_on_or_before_boundary",
+      "selected_exam": null,
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-river-03-26",
+        "r-river-03-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-river-04",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-river-04",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-04-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-04-26",
+        "r-river-04-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-river-05",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-river-05",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-05-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-05-26",
+        "r-river-05-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-river-06",
+      "event_ids": [
+        "r-river-06-refused"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "meal",
+      "outcome": "refused",
+      "period": "reference",
+      "person": "r-river-06",
+      "reason": "explicit_refusal",
+      "selected_exam": null,
+      "severity": "severe",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-river-07",
+      "event_ids": [
+        "r-river-07-transfer"
+      ],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-river-07",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-07-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-07-26",
+        "r-river-07-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-river-08",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-river-08",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-08-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-08-26",
+        "r-river-08-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-river-09",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-river-09",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-09-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-river-09-26",
+        "r-river-09-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "yue-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-river-10",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-river-10",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-10-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-10-26",
+        "r-river-10-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-river-11",
+      "event_ids": [
+        "r-river-11-missing"
+      ],
+      "exam_submitting_site": null,
+      "functional_item": "wash",
+      "outcome": "pending",
+      "period": "reference",
+      "person": "r-river-11",
+      "reason": "lost_contact_material_pending",
+      "selected_exam": null,
+      "severity": "moderate",
+      "window_exam_ids": []
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-river-12",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-river-12",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-12-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-river-12-26",
+        "r-river-12-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-river-13",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-river-13",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-13-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-13-26",
+        "r-river-13-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-river-14",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-river-14",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-14-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-14-26",
+        "r-river-14-29"
+      ]
+    },
+    {
+      "calibration_paths": [],
+      "episode": "r-river-15",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "inconvertible",
+      "period": "reference",
+      "person": "r-river-15",
+      "reason": "no_applicable_calibration",
+      "selected_exam": "r-river-15-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-river-15-26",
+        "r-river-15-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-meal-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-river-16",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-river-16",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-16-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-16-26",
+        "r-river-16-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "needs_help"
+        }
+      ],
+      "episode": "r-river-17",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "not_improved",
+      "period": "reference",
+      "person": "r-river-17",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-17-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-17-26",
+        "r-river-17-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-severe-meal-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-river-18",
+      "event_ids": [
+        "r-river-18-late_packet"
+      ],
+      "exam_submitting_site": "river",
+      "functional_item": "meal",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-river-18",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-18-29",
+      "severity": "severe",
+      "window_exam_ids": [
+        "r-river-18-29"
+      ]
+    },
+    {
+      "calibration_paths": [
+        {
+          "edges": [
+            "cmn-moderate-wash-signed"
+          ],
+          "verdict": "independent"
+        }
+      ],
+      "episode": "r-river-19",
+      "event_ids": [],
+      "exam_submitting_site": "river",
+      "functional_item": "wash",
+      "outcome": "improved",
+      "period": "reference",
+      "person": "r-river-19",
+      "reason": "concordant_paths",
+      "selected_exam": "r-river-19-29",
+      "severity": "moderate",
+      "window_exam_ids": [
+        "r-river-19-26",
+        "r-river-19-29"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "all_strata_raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "common_population_coverage": 1.0,
+      "current_period": "current",
+      "deaths": {
+        "current": 0,
+        "reference": 0
+      },
+      "functional_item": "meal",
+      "gap_interval": {
+        "lower": -0.1125,
+        "upper": 0.0
+      },
+      "gap_line": -0.07,
+      "gate_failures": [],
+      "normalized_weights": {
+        "meal|moderate": 0.55,
+        "meal|severe": 0.45
+      },
+      "raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "recommendation": "verify_records",
+      "recommendation_reason": "interval_crosses_gap_line",
+      "reference_period": "reference",
+      "refused": {
+        "current": 1,
+        "reference": 1
+      },
+      "site": "river",
+      "strata": {
+        "meal|moderate": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 6,
+              "lower": 0.6666666666666666,
+              "point": 0.6666666666666666,
+              "upper": 0.6666666666666666
+            },
+            "classified": 6,
+            "classified_episodes": [
+              "c-river-02",
+              "c-river-04",
+              "c-river-08",
+              "c-river-10",
+              "c-river-14",
+              "c-river-16"
+            ],
+            "deaths": 0,
+            "improved": 4,
+            "raw_denominator": 6,
+            "refused": 0,
+            "swing": 0,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 0
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 6,
+              "lower": 0.6666666666666666,
+              "point": 0.6666666666666666,
+              "upper": 0.6666666666666666
+            },
+            "classified": 6,
+            "classified_episodes": [
+              "r-river-02",
+              "r-river-04",
+              "r-river-08",
+              "r-river-10",
+              "r-river-14",
+              "r-river-16"
+            ],
+            "deaths": 0,
+            "improved": 4,
+            "raw_denominator": 6,
+            "refused": 0,
+            "swing": 0,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 0
+            }
+          },
+          "weight_published": 0.55
+        },
+        "meal|severe": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 4,
+              "lower": 0.25,
+              "point": 0.5,
+              "upper": 0.5
+            },
+            "classified": 2,
+            "classified_episodes": [
+              "c-river-00",
+              "c-river-12"
+            ],
+            "deaths": 0,
+            "improved": 1,
+            "raw_denominator": 4,
+            "refused": 1,
+            "swing": 1,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 1
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 4,
+              "lower": 0.5,
+              "point": 0.6666666666666666,
+              "upper": 0.5
+            },
+            "classified": 3,
+            "classified_episodes": [
+              "r-river-00",
+              "r-river-12",
+              "r-river-18"
+            ],
+            "deaths": 0,
+            "improved": 2,
+            "raw_denominator": 4,
+            "refused": 1,
+            "swing": 0,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 0
+            }
+          },
+          "weight_published": 0.45
+        }
+      },
+      "supported_strata": [
+        "meal|moderate",
+        "meal|severe"
+      ],
+      "unsupported_strata": []
+    },
+    {
+      "all_strata_raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "common_population_coverage": 1.0,
+      "current_period": "current",
+      "deaths": {
+        "current": 1,
+        "reference": 1
+      },
+      "functional_item": "wash",
+      "gap_interval": {
+        "lower": -0.285714,
+        "upper": 0.285714
+      },
+      "gap_line": -0.08,
+      "gate_failures": [
+        {
+          "periods_under": [
+            "reference",
+            "current"
+          ],
+          "reason": "below_least_classified",
+          "stratum": "wash|severe",
+          "threshold": 2
+        }
+      ],
+      "normalized_weights": {
+        "wash|moderate": 0.6,
+        "wash|severe": 0.4
+      },
+      "raw_denominators": {
+        "current": 10,
+        "reference": 10
+      },
+      "recommendation": "verify_records",
+      "recommendation_reason": "quality_gate_failed:below_least_classified",
+      "reference_period": "reference",
+      "refused": {
+        "current": 0,
+        "reference": 0
+      },
+      "site": "river",
+      "strata": {
+        "wash|moderate": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 7,
+              "lower": 0.42857142857142855,
+              "point": 0.5,
+              "upper": 0.5714285714285714
+            },
+            "classified": 6,
+            "classified_episodes": [
+              "c-river-01",
+              "c-river-05",
+              "c-river-07",
+              "c-river-13",
+              "c-river-17",
+              "c-river-19"
+            ],
+            "deaths": 0,
+            "improved": 3,
+            "raw_denominator": 7,
+            "refused": 0,
+            "swing": 1,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 1
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 7,
+              "lower": 0.42857142857142855,
+              "point": 0.5,
+              "upper": 0.5714285714285714
+            },
+            "classified": 6,
+            "classified_episodes": [
+              "r-river-01",
+              "r-river-05",
+              "r-river-07",
+              "r-river-13",
+              "r-river-17",
+              "r-river-19"
+            ],
+            "deaths": 0,
+            "improved": 3,
+            "raw_denominator": 7,
+            "refused": 0,
+            "swing": 1,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 0,
+              "pending": 1
+            }
+          },
+          "weight_published": 0.6
+        },
+        "wash|severe": {
+          "current": {
+            "bounds": {
+              "denominator_excluding_deaths": 2,
+              "lower": 0.5,
+              "point": 1.0,
+              "upper": 1.0
+            },
+            "classified": 1,
+            "classified_episodes": [
+              "c-river-09"
+            ],
+            "deaths": 1,
+            "improved": 1,
+            "raw_denominator": 3,
+            "refused": 0,
+            "swing": 1,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 1,
+              "pending": 0
+            }
+          },
+          "reference": {
+            "bounds": {
+              "denominator_excluding_deaths": 2,
+              "lower": 0.5,
+              "point": 1.0,
+              "upper": 1.0
+            },
+            "classified": 1,
+            "classified_episodes": [
+              "r-river-09"
+            ],
+            "deaths": 1,
+            "improved": 1,
+            "raw_denominator": 3,
+            "refused": 0,
+            "swing": 1,
+            "swing_by_outcome": {
+              "discordant": 0,
+              "inconvertible": 1,
+              "pending": 0
+            }
+          },
+          "weight_published": 0.4
+        }
+      },
+      "supported_strata": [
+        "wash|moderate",
+        "wash|severe"
+      ],
+      "unsupported_strata": []
+    }
+  ],
+  "outcome_counts": {
+    "death": 2,
+    "improved": 19,
+    "inconvertible": 2,
+    "not_improved": 12,
+    "pending": 3,
+    "refused": 2
+  },
+  "prior_actions_touching_site": [],
+  "queue_assisting": [],
+  "queue_owned": [
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "c-river-11",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified",
+      "outcome": "pending",
+      "parallel_requests": [],
+      "period": "current",
+      "person": "c-river-11",
+      "responsible_site": "river",
+      "selected_exam": null,
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "c-river-15",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "current",
+      "person": "c-river-15",
+      "responsible_site": "river",
+      "selected_exam": "c-river-15-29",
+      "severity": "severe",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "c-river-18",
+      "functional_item": "meal",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "interval_crosses_gap_line",
+      "outcome": "pending",
+      "parallel_requests": [],
+      "period": "current",
+      "person": "c-river-18",
+      "responsible_site": "river",
+      "selected_exam": null,
+      "severity": "severe",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-river-11",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified",
+      "outcome": "pending",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-river-11",
+      "responsible_site": "river",
+      "selected_exam": null,
+      "severity": "moderate",
+      "transferred": false
+    },
+    {
+      "assisting_sites": [],
+      "calibration_paths": [],
+      "episode": "r-river-15",
+      "functional_item": "wash",
+      "origin_action": null,
+      "origin_disposition": "verify_records",
+      "origin_reason": "quality_gate_failed:below_least_classified",
+      "outcome": "inconvertible",
+      "parallel_requests": [],
+      "period": "reference",
+      "person": "r-river-15",
+      "responsible_site": "river",
+      "selected_exam": "r-river-15-29",
+      "severity": "severe",
+      "transferred": false
+    }
+  ],
+  "site": "river",
+  "transferred_cases_submitted_here": [
+    {
+      "episode": "c-hill-07",
+      "outcome": "improved",
+      "responsible_site": "hill",
+      "selected_exam": "c-hill-07-29"
+    },
+    {
+      "episode": "c-port-07",
+      "outcome": "improved",
+      "responsible_site": "port",
+      "selected_exam": "c-port-07-29"
+    },
+    {
+      "episode": "r-hill-07",
+      "outcome": "improved",
+      "responsible_site": "hill",
+      "selected_exam": "r-hill-07-29"
+    },
+    {
+      "episode": "r-port-07",
+      "outcome": "improved",
+      "responsible_site": "port",
+      "selected_exam": "r-port-07-29"
+    }
+  ]
+}
